@@ -18,4 +18,5 @@ Addons:
   
 ## Step-by-Step Setup
 1. Download the latest release from [Releases Page]
-2. Place `.sk` file in `/plugins/Skript/scripts/`
+2. Place `PandaMenus` folder in `/plugins/Skript/scripts/`
+3. Run `/sk reload \PandaMenus\`
