@@ -1,9 +1,9 @@
 # Installation Instructions
 
 ## Requirements
-- Paper Server Version: 1.21.10
-- Skript: v2.13.2
-- Addons:
+Paper Server Version: 1.21.10
+Skript: v2.13.2
+Addons:
 - **SkBee** v3.15.0
 - **Oopsk** v1.0-beta2
 - **Skript-gui** v1.3.1
